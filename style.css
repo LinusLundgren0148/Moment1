@@ -1,0 +1,183 @@
+/* CSS för webbplatsen Sju sorters kakor */
+
+/* Grundinställningar för sidan */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e9e4d6;
+  background-image: url("bilder/bakgrund.jpg");
+  background-repeat: repeat;
+  background-size: 1000px;
+  color: #343c32;
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+/* Textens bredd */
+p, li {
+  max-width: 720px;
+}
+
+/* Navigationsmenyn, bakgrundsfärg, positionering, storlek mm */
+#meny-rubrik {
+  color: #e9e4d6;
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
+nav {
+  background-color: #405b45;
+  padding: 22px;
+  text-align: center;
+}
+
+nav li {
+  display: inline;
+  margin: 0 16px;
+}
+
+nav a {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #dce8d2;
+}
+
+/* Rubriker, typsnitt, avstånd, storlek och färg */
+h1 {
+  color: #344c37;
+  font-family: Georgia, serif;
+  font-size: 42px;
+  text-align: center;
+  margin: 10px 0 20px;
+}
+
+h2 {
+  color: #527052;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+h3 {
+  color: #637d58;
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+/* Sidhuvudet */
+header {
+  background-color: #e3eadb;
+  padding: 32px;
+  margin-bottom: 28px;
+}
+
+header figure {
+  text-align: center;
+  margin: 10px 0 22px;
+}
+
+header p {
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* Recept och introduktion, positionering av bilder, text, färgsättning mm */
+article {
+  background-color: #fffdf8;
+  margin: 28px 0;
+  padding: 32px;
+}
+
+#om-sju-sorters-kakor {
+  background-color: #fffdf8;
+  padding: 32px;
+  margin-bottom: 28px;
+}
+
+/* Bilder, position, bredd, rundning av hörn, utseende på bildtexterna */
+#om-sju-sorters-kakor figure {
+  text-align: center;
+  margin: 10px auto 22px;
+}
+
+img {
+  max-width: 100%;
+  border: 1px solid #d8cbb5;
+  border-radius: 12px;
+}
+
+article figure {
+  text-align: center;
+  margin: 10px auto 22px;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #687064;
+  font-style: italic;
+}
+
+/* Länkar tillbaka till menyn */
+article a[href="#meny-rubrik"] {
+  display: inline-block;
+  padding: 9px 16px;
+  background-color: #486447;
+  color: #ffffff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+article a[href="#meny-rubrik"]:hover {
+  background-color: #718767;
+  color: #ffffff;
+}
+
+/* Sidfoten */
+footer {
+  background-color: #405b45;
+  color: #ffffff;
+  padding: 28px;
+  text-align: center;
+}
+
+/* Källor och bildrättigheter */
+#kallor {
+  background-color: #e9e4d6;
+  color: #343c32;
+  padding: 26px;
+  text-align: left;
+}
+
+#kallor h2 {
+  color: #344c37;
+  font-size: 27px;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+#kallor h3 {
+  color: #486447;
+  font-size: 21px;
+  margin-top: 24px;
+}
+
+#kallor a {
+  color: #405b45;
+  font-weight: bold;
+}
+
+#kallor a:hover {
+  color: #718767;
+}
+
+/* Text i sidfoten */
+footer p {
+  margin: 10px auto;
+}

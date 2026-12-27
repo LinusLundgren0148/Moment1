@@ -1,0 +1,451 @@
+
+<!DOCTYPE html>
+<!-- Jag satte lang="sv" för att sidan är på svenska. På så sätt kan skärmläsare läsa upp texten med rätt uttal. -->
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+
+   <!-- Länkar min HTML kod med min CSS. -->
+  <link rel="stylesheet" href="style.css">
+ 
+  <!-- Jag la till viewport så att sidan fungerar på mobilen också. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Jag skrev en description eftersom det är texten som kan synas i t.ex. Google när man söker. -->
+  <meta name="description" content="Recept på sju klassiska svenska småkakor till fikat.">
+
+  <!-- title är texten som syns uppe i webbläsarens flik. -->
+  <title>Sju sorters kakor - recept på klassiska småkakor</title>
+</head>
+
+<body>
+  <!-- Allt som faktiskt syns på sidan lägger jag i body. -->
+  <!-- Sidhuvudet med sidans namn. Jag valde header för toppen av sidan och använder h1 bara en
+       gång på hela sidan eftersom det är sidans huvudrubrik.
+       Texten under rubriken har jag hittat på själv enligt uppgiften. -->
+  <header id="toppen">
+    <h1>Sju sorters kakor</h1>
+
+    <!-- Jag använder p för vanliga textstycken. strong gör texten fet och markerar att den är extra viktig. -->
+    <p>Recept på sju klassiska småkakor till <strong>kafferepet</strong>, kalaset eller vardagsfikat.</p>
+  </header>
+
+  <!-- Menyn ("kakfatet"). Jag valde nav eftersom det är sidans meny, och en ul
+       eftersom menyn bara är en lista med länkar i valfri ordning.
+       h2 är underrubrik under h1, och varje li är en punkt i listan. -->
+  <nav>
+    <h2 id="meny-rubrik">Kakfatet - välj en kaka</h2>
+    <ul>
+      <!-- Jag valde a (anchor/ankare) för länkar, och href talar om vart länken går.
+           När href börjar med # hoppar länken till ett id längre ner på samma sida,
+           istället för till en annan sida. -->
+      <li><a href="#om-sju-sorters-kakor">Om sju sorters kakor</a></li>
+      <li><a href="#drommar">Drömmar</a></li>
+      <li><a href="#finska-pinnar">Finska pinnar</a></li>
+      <li><a href="#hallongrottor">Hallongrottor</a></li>
+      <li><a href="#kolasnittar">Kolasnittar</a></li>
+      <li><a href="#schackrutor">Schackrutor</a></li>
+      <li><a href="#havrekakor">Havrekakor</a></li>
+      <li><a href="#chokladkakor">Chokladkakor med chokladbitar</a></li>
+      <li><a href="#kallor">Källor och bildrättigheter</a></li>
+    </ul>
+  </nav>
+
+  <!-- Jag valde main för sidans huvudinnehåll, alltså alla kakor. -->
+  <main id="huvudinnehall">
+
+    <!-- Inledningen om traditionen. Jag valde section och inte article
+         eftersom texten inte riktigt står för sig själv. Texten kommer från Sju-sorters-kakor.txt
+         (jag tog dock bort ett dubbelt "och" från textfilen i uppgiften). -->
+    <section id="om-sju-sorters-kakor">
+      <h2>Om sju sorters kakor</h2>
+
+      <!-- Jag valde figure för bild + bildtext (figcaption) eftersom de hör ihop.
+           Jag skrev in width och height så att sidan inte hoppar när bilden laddas.
+           Alt-texten beskriver bilden så att personer som använder skärmläsare
+           kan få en beskrivning av vad bilden visar. -->
+      <figure>
+        <img src="bilder/ingredienser.jpg" width="600" height="800"
+             alt="Bakingredienser sedda ovanifrån: en kavel, en skål med mjöl, ägg och smör på en randig kökshandduk.">
+        <figcaption>Ingredienser till småkakor. Foto: Lauren Gray, Unsplash.</figcaption>
+      </figure>
+
+      <!-- Jag kursiverar med em när ett ord ska betonas, inte bara för att det ska se snyggt ut. -->
+      <p>Att bjuda på <em>sju sorters kakor</em> är en klassisk svensk fikatradition och syftar på det minsta antalet kaksorter som etiketten tidigare föreskrev att kakfatet ska innehålla. Tanken är att erbjuda ett varierat urval av småkakor så att det finns något för olika smaker: spröda, mjuka, chokladiga, kryddiga och fruktiga kakor.</p>
+
+      <p>Utöver småkakorna serveras även vetebröd och tårta. Traditionen förknippas ofta med kafferep och högtider men passar lika bra till vardagsfika eller kalas och har funnits sedan 1800-talet.</p>
+
+      <p><strong>På den här sidan finns recept på sju småkakor att prova på!</strong></p>
+    </section>
+
+    <!-- KAKA 1 - Drömmar (text från Drommar.txt).
+         Jag valde article för varje kaka eftersom varje recept är en egen del som kan läsas för sig. -->
+    <article id="drommar">
+      <h2>Drömmar</h2>
+
+      <figure>
+        <img src="bilder/drommar.jpg" width="600" height="800"
+             alt="Runda, ljusa drömmar med sprucken yta ligger på ett bakplåtspapper.">
+        <figcaption>Nygräddade drömmar. Foto: Nur Tok, Pexels.</figcaption>
+      </figure>
+
+      <p>Drömmar är mycket spröda småkakor med mild vaniljsmak som är lätta att baka. <em>Hjorthornssalt</em> gör att kakorna får sin karakteristiskt porösa och ljuvligt frasiga konsistens.</p>
+
+      <p><strong>Antal:</strong> 40-45 kakor</p>
+
+      <!-- Jag valde en ul (punktlista) för ingredienserna eftersom ordningen inte spelar någon roll.
+           Jag använde abbr för att förklara vad förkortningarna betyder.
+           h3 är en underrubrik inne i recepten som används flera gånger. -->
+      <section>
+        <h3>Ingredienser</h3>
+        <ul>
+          <li>100 g smör</li>
+          <li>3 <abbr title="deciliter">dl</abbr> strösocker</li>
+          <li>1 dl rapsolja</li>
+          <li>2 <abbr title="tesked">tsk</abbr> vaniljsocker</li>
+          <li>1 tsk hjorthornssalt</li>
+          <li>4 dl vetemjöl</li>
+        </ul>
+      </section>
+
+      <!-- Jag valde en ol (numrerad lista) för stegen eftersom man måste göra dem i rätt ordning.
+           Siffrorna kommer automatiskt så jag tog bort dem från texten. -->
+      <section>
+        <h3>Gör så här</h3>
+        <ol>
+          <li>Sätt ugnen på 150 °C.</li>
+          <li>Rör smör och socker mjukt.</li>
+          <li>Tillsätt oljan, lite i taget, under vispning.</li>
+          <li>Blanda vaniljsocker och hjorthornssalt med lite av mjölet och rör ned blandningen i smeten. Tillsätt sedan resten av mjölet.</li>
+          <li>Rulla små bollar av degen och lägg dem på plåtar med bakplåtspapper.</li>
+          <li>Grädda mitt i ugnen i cirka 15-20 minuter och låt kallna på plåten.</li>
+        </ol>
+      </section>
+
+      <!-- Jag la en länk tillbaka upp till menyn efter varje kaka så man slipper scrolla. -->
+      <p><a href="#meny-rubrik">Tillbaka till kakfatet</a></p>
+    </article>
+
+    <!-- KAKA 2 - Finska pinnar (text från Finska-pinnar.txt, rättade också stavfelet från textfilen "rbeta").
+         Ingredienserna är uppdelade i deg och garnering, därför valde jag h4-rubriker under h3.
+         Jag följer samma struktur som innan med listelement, rubriker, text och förklaringar av förkortningar (abbr) i alla mina recept. -->
+    <article id="finska-pinnar">
+      <h2>Finska pinnar</h2>
+
+      <figure>
+        <img src="bilder/mandel.jpg" width="800" height="533"
+             alt="En vit skål fylld med hela sötmandlar på ett mörkt träbord.">
+        <figcaption>Sötmandel - en viktig ingrediens i finska pinnar. Foto: Lorena Galeano, Pexels.</figcaption>
+      </figure>
+
+      <p>Finska pinnar är spröda mördegskakor med mandel och pärlsocker på toppen. Trots namnet är de en välkänd klassiker på <em>svenska</em> kakfat.</p>
+
+      <p><strong>Antal:</strong> cirka 60 kakor</p>
+
+      <section>
+        <h3>Ingredienser</h3>
+
+        <h4>Deg</h4>
+        <ul>
+          <li>200 g smör</li>
+          <li>1 dl strösocker</li>
+          <li>4,5 dl vetemjöl</li>
+          <li>1 tsk vaniljsocker</li>
+          <li>1 dl mandelmjöl</li>
+          <li>1 äggvita</li>
+        </ul>
+
+        <h4>Garnering</h4>
+        <ul>
+          <li>cirka 1 dl hackad sötmandel</li>
+          <li>2 <abbr title="matsked">msk</abbr> pärlsocker</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Gör så här</h3>
+        <ol>
+          <li>Sätt ugnen på 175 °C.</li>
+          <li>Blanda mandelmjöl, vetemjöl, socker och vaniljsocker och arbeta ihop med tärnat smör till en deg. Låt vila i kylskåp cirka 30 minuter.</li>
+          <li>Dela degen i 8 delar och rulla varje del till en 30 cm lång längd.</li>
+          <li>Lägg längderna på en plåt med bakplåtspapper.</li>
+          <li>Vispa upp äggvitan lätt och pensla längderna.</li>
+          <li>Strö över hackad mandel och pärlsocker och dela längderna i cirka 4 cm långa bitar. Sära bitarna lite så att de inte fastnar i varandra.</li>
+          <li>Grädda mitt i ugnen i cirka 10-12 minuter.</li>
+        </ol>
+      </section>
+
+      <p><a href="#meny-rubrik">Tillbaka till kakfatet</a></p>
+    </article>
+
+    <!-- KAKA 3 - Hallongrottor (text från Hallongrottor.txt).
+         Bilden är förmodligen gjord med AI så jag skrev det i bildtexten. -->
+    <article id="hallongrottor">
+      <h2>Hallongrottor</h2>
+
+      <figure>
+        <img src="bilder/hallongrottor.jpg" width="800" height="800"
+             alt="Hallongrottor i vita pappersformar med en klick röd hallonsylt i mitten, upplagda på ett vitt kakfat på fot.">
+        <figcaption>Hallongrottor på kakfat. <strong>Bilden är AI-genererad</strong> (ChatGPT).</figcaption>
+      </figure>
+
+      <p>Hallongrottor är mördegskakor med en liten grop fylld med ljuvlig hallonsylt. De är både enkla att baka och uppskattade på kakfatet.</p>
+
+      <p><strong>Antal:</strong> 20-24 kakor</p>
+
+      <section>
+        <h3>Ingredienser</h3>
+        <ul>
+          <li>200 g smör eller margarin</li>
+          <li>1 dl strösocker</li>
+          <li>2 tsk vaniljsocker</li>
+          <li>4,5 dl vetemjöl</li>
+          <li>1 tsk bakpulver</li>
+          <li>1 dl fast hallonsylt</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Gör så här</h3>
+        <ol>
+          <li>Sätt ugnen på 200 °C.</li>
+          <li>Arbeta snabbt ihop smör, socker, vaniljsocker, vetemjöl och bakpulver till en deg, gärna i matberedare.</li>
+          <li>Rulla degen till små bollar och lägg dem i små kakformar, cirka 5 cm i diameter.</li>
+          <li>Gör en grop i varje kaka med ett finger eller skaftet på en sked.</li>
+          <li>Fyll groparna med hallonsylt.</li>
+          <li>Grädda i cirka 12-15 minuter och låt sedan svalna på galler.</li>
+        </ol>
+      </section>
+
+      <p><a href="#meny-rubrik">Tillbaka till kakfatet</a></p>
+    </article>
+
+    <!-- KAKA 4 - Kolasnittar (text från Kolasnittar.txt, rättade "bakpltåspapper").
+         Den här bilden är också AI-genererad. -->
+    <article id="kolasnittar">
+      <h2>Kolasnittar</h2>
+
+      <figure>
+        <img src="bilder/kolasnittar.jpg" width="800" height="533"
+             alt="Gyllenbruna kolasnittar skurna i sneda bitar, upplagda på ett vitt kakfat på fot.">
+        <figcaption>Kolasnittar på kakfat. <strong>Bilden är AI-genererad</strong> (ChatGPT).</figcaption>
+      </figure>
+
+      <p>Kolasnittar är avlånga, lite sega småkakor med smak av sirap och vanilj. De skärs i sneda bitar <em>direkt</em> när de kommer ut ur ugnen.</p>
+
+      <p><strong>Antal:</strong> 20 kakor</p>
+
+      <section>
+        <h3>Ingredienser</h3>
+        <ul>
+          <li>100 g smör</li>
+          <li>1 dl strösocker</li>
+          <li>2 msk mörk sirap</li>
+          <li>2,5 dl vetemjöl</li>
+          <li>1 tsk bakpulver</li>
+          <li>1 tsk vaniljsocker</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Gör så här</h3>
+        <ol>
+          <li>Sätt ugnen på 175 °C.</li>
+          <li>Rör smör, socker och sirap mjukt.</li>
+          <li>Blanda vetemjöl, bakpulver och vaniljsocker. Arbeta sedan ihop med smörsmeten till en deg.</li>
+          <li>Dela degen i två delar och rulla dem till längder, cirka 40 cm långa.</li>
+          <li>Lägg längderna på en plåt med bakplåtspapper och platta till dem.</li>
+          <li>Grädda mitt i ugnen cirka 12 minuter.</li>
+          <li>Låt kakorna svalna något och skär längderna i sneda bitar medan de fortfarande är varma.</li>
+        </ol>
+      </section>
+
+      <p><a href="#meny-rubrik">Tillbaka till kakfatet</a></p>
+    </article>
+
+    <!-- KAKA 5 - Schackrutor (text från Schakrutor.txt).
+         I txt-filen hade stegen inga nummer men jag gjorde en ol ändå för att ordningen är viktig.
+         Rättade också "Dela degarna dem". -->
+    <article id="schackrutor">
+      <h2>Schackrutor</h2>
+
+      <figure>
+        <img src="bilder/schackrutor.jpg" width="800" height="533"
+             alt="En person i jeansskjorta knådar en mörk chokladdeg på en vit bänkskiva.">
+        <figcaption>Den mörka degen till schackrutorna knådas. Foto: Nicole Michalou, Pexels.</figcaption>
+      </figure>
+
+      <p>Schackrutor är klassiska småkakor med ett dekorativt rutmönster av ljus och chokladsmakande mördeg. Kakorna blir spröda och ser mycket läckra ut på kakfatet. De imponerar med sitt utseende men är <em>väldigt enkla</em> att baka.</p>
+
+      <p><strong>Antal:</strong> cirka 50 kakor</p>
+
+      <section>
+        <h3>Ingredienser</h3>
+
+        <h4>Till båda degarna</h4>
+        <ul>
+          <li>200 g osaltat smör</li>
+          <li>1 dl strösocker</li>
+          <li>4,5 dl vetemjöl</li>
+        </ul>
+
+        <h4>Ljus deg</h4>
+        <ul>
+          <li>2 tsk vaniljsocker</li>
+        </ul>
+
+        <h4>Mörk deg</h4>
+        <ul>
+          <li>2 msk kakao</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Gör så här</h3>
+        <ol>
+          <li>Ta fram smöret så att det hinner bli rumsvarmt.</li>
+          <li>Vispa ihop smör och socker till en jämn smet.</li>
+          <li>Tillsätt vetemjöl, lite i taget, och fortsätt röra tills det blir stora smulor.</li>
+          <li>Dela degen i två lika stora delar.</li>
+          <li>Arbeta in kakaon i den ena delen och vaniljsockret i den andra så att du får en ljus och en mörk deg.</li>
+          <li>Dela degarna i två delar så att du får två ljusa och två mörka delar.</li>
+          <li>Rulla ut till längder och tryck till dem mot bakbordet så att längderna får platta kanter. Lägg dem tätt ihop, med två ovanpå de andra, så att de bildar ett litet schackmönster.</li>
+          <li>Låt vila i kylen 1-2 timmar.</li>
+          <li>Sätt ugnen på 200 °C.</li>
+          <li>Ta fram längden och skär cirka 3-4 mm tjocka skivor.</li>
+          <li>Lägg kakorna på en plåt med bakplåtspapper och grädda mitt i ugnen i cirka 8-10 minuter.</li>
+        </ol>
+      </section>
+
+      <p><a href="#meny-rubrik">Tillbaka till kakfatet</a></p>
+    </article>
+
+    <!-- KAKA 6 - Havrekakor, en av mina egna favoriter (fanns inte i materialet).
+         Texten och receptet är skrivna utifrån ett vanligt grundrecept och sedan redigerade.
+         Bilden kommer från Unsplash och får användas gratis. -->
+    <article id="havrekakor">
+      <h2>Havrekakor</h2>
+
+      <figure>
+        <img src="bilder/havrekakor.jpg" width="600" height="747"
+             alt="Gyllenbruna havrekakor på ett bakplåtspapper i en svart trådkorg, bredvid en kopp te.">
+        <figcaption>Havrekakor till fikat. Foto: Unsplash.</figcaption>
+      </figure>
+
+      <p>Havrekakor är frasiga i kanten och lite sega i mitten, med en rostad smak av havregryn och smör. De är snabba att baka och ett <em>mustigare</em> inslag bland de spröda mördegskakorna på kakfatet.</p>
+
+      <p><strong>Antal:</strong> cirka 30 kakor</p>
+
+      <section>
+        <h3>Ingredienser</h3>
+        <ul>
+          <li>125 g smör</li>
+          <li>1 dl strösocker</li>
+          <li>1 msk ljus sirap</li>
+          <li>2 dl havregryn</li>
+          <li>1,5 dl vetemjöl</li>
+          <li>1 tsk bakpulver</li>
+          <li>1 tsk vaniljsocker</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Gör så här</h3>
+        <ol>
+          <li>Sätt ugnen på 175 °C.</li>
+          <li>Smält smöret i en kastrull och rör ner socker och sirap.</li>
+          <li>Blanda havregryn, vetemjöl, bakpulver och vaniljsocker i en skål och rör ner det i smörblandningen.</li>
+          <li>Rulla degen till bollar, cirka 2 cm stora, och lägg dem på en plåt med bakplåtspapper. Lämna <strong>gott om plats</strong> mellan kakorna eftersom de flyter ut.</li>
+          <li>Platta till kakorna lätt med en gaffel.</li>
+          <li>Grädda mitt i ugnen i cirka 10-12 minuter, tills kakorna är gyllenbruna.</li>
+          <li>Låt kakorna svalna på plåten innan du flyttar dem.</li>
+        </ol>
+      </section>
+
+      <p><a href="#meny-rubrik">Tillbaka till kakfatet</a></p>
+    </article>
+
+    <!-- KAKA 7 - Chokladkakor (fanns inte heller i materialet).
+         Texten och receptet är skrivna utifrån ett vanligt grundrecept och sedan redigerade ytterligare.
+         Bilden kommer från Unsplash. Jag redigerade den lite i Photoshop så den inte blev så lång. -->
+    <article id="chokladkakor">
+      <h2>Chokladkakor med chokladbitar</h2>
+
+      <figure>
+        <img src="bilder/chokladkakor.jpg" width="600" height="800"
+             alt="Runda chokladkakor med bitar av mörk choklad utspridda på tidningspapper, några av kakorna är avbrutna.">
+        <figcaption>Chokladkakor med chokladbitar. Foto: Unsplash.</figcaption>
+      </figure>
+
+      <!-- Jag valde span med lang="en" runt "chocolate chip cookies" eftersom det är engelska.
+           Då läser skärmläsare upp orden med engelskt uttal. span påverkar inte utseendet
+           men passar bättre än om jag använder div som tagg. -->
+      <p>Chokladkakor med chokladbitar - på engelska <span lang="en">chocolate chip cookies</span> - är mjuka och sega i mitten med smältande bitar av mörk choklad. De står för det <em>chokladiga</em> på kakfatet.</p>
+
+      <p><strong>Antal:</strong> cirka 24 kakor</p>
+
+      <section>
+        <h3>Ingredienser</h3>
+        <ul>
+          <li>125 g rumsvarmt smör</li>
+          <li>1 dl strösocker</li>
+          <li>1 dl farinsocker</li>
+          <li>1 ägg</li>
+          <li>1 tsk vaniljsocker</li>
+          <li>3 dl vetemjöl</li>
+          <li>2 msk kakao</li>
+          <li>½ tsk bikarbonat</li>
+          <li>1 <abbr title="kryddmått">krm</abbr> salt</li>
+          <li>100 g mörk choklad</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Gör så här</h3>
+        <ol>
+          <li>Sätt ugnen på 175 °C.</li>
+          <li>Rör smör, strösocker och farinsocker poröst.</li>
+          <li>Rör ner ägget och vaniljsockret.</li>
+          <li>Blanda vetemjöl, kakao, bikarbonat och salt och rör ner det i smeten.</li>
+          <li>Hacka chokladen grovt och blanda ner den i degen.</li>
+          <li>Klicka ut degen med en matsked på plåtar med bakplåtspapper. Lämna plats mellan kakorna.</li>
+          <li>Grädda mitt i ugnen i cirka 8-10 minuter. Kakorna ska vara <strong>mjuka i mitten</strong> när de tas ut - de stelnar när de svalnar.</li>
+        </ol>
+      </section>
+
+      <p><a href="#meny-rubrik">Tillbaka till kakfatet</a></p>
+    </article>
+
+  </main>
+
+  <!-- Jag valde footer för sidfoten. Här skrev jag var alla texter och bilder kommer ifrån och vem
+       som gjort sidan. Källorna ligger i en egen section med id så att man kan länka dit från menyn. -->
+  <footer>
+    <section id="kallor">
+      <h2>Källor och bildrättigheter</h2>
+
+      <h3>Texter</h3>
+      <ul>
+        <li>Recepten på drömmar, finska pinnar, hallongrottor, kolasnittar och schackrutor bygger på recept från <a href="https://www.ica.se/recept/">Ica.se</a>, och egen redigering (kursmaterial).</li>
+        <li>Texten om sju sorters kakor är tagen från egen redigering och kursmaterial.</li>
+        <li>Recepten på havrekakor och chokladkakor med chokladbitar är skrivna med egen redigering, utifrån klassiska grundrecept.</li>
+      </ul>
+
+      <h3>Bilder</h3>
+      <ul>
+        <li>Ingredienser till småkakor: Lauren Gray.</li>
+        <li>Drömmar: Nur Tok.</li>
+        <li>Sötmandel: Lorena Galeano.</li>
+         <li>Bakgrund: AI-genererad.</li>
+        <li>Hallongrottor och kolasnittar: AI-genererade bilder (ChatGPT).</li>
+        <li>Mörk deg till schackrutor: Nicole Michalou.</li>
+        <li>Havrekakor och chokladkakor: <a href="https://unsplash.com/license">Unsplash-licens</a>.</li>
+      </ul>
+    </section>
+
+    <!-- Vem som gjort sidan. -->
+    <p>Webbsidan är skapad av <strong>Linus Lundgren</strong> 
+  </footer>
+
+</body>
+</html>
